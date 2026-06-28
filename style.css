@@ -1,0 +1,720 @@
+/* ===================================================
+   SHRI CHARBHUJA MANDIR MAKRANA
+   Premium Temple Theme
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f6f2;
+    color:#3d3428;
+    overflow-x:hidden;
+}
+
+/* Marble Background */
+
+body::before{
+    content:"";
+    inset:0;
+    background: 
+    url("file:///C:/Users/infop/Downloads/WhatsApp%20Image%202026-06-28%20at%2015.24.51%20(1).jpeg") center/cover;
+    z-index:-2;
+}
+
+/* Golden Glow */
+
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle at top,
+    rgba(255,215,120,.12),
+    transparent 70%);
+    z-index:-1;
+}
+
+/* Loader */
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.loader-content{
+    text-align:center;
+}
+
+.chakra{
+    width:80px;
+    height:80px;
+    border:5px solid #d4af37;
+    border-top:5px solid transparent;
+    border-radius:50%;
+    animation:spin 2s linear infinite;
+    margin:auto;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* Navigation */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:2px solid #d4af37;
+    z-index:999;
+}
+
+nav{
+    max-width:1300px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+}
+
+.logo{
+    font-family:'Cinzel',serif;
+    font-size:28px;
+    font-weight:bold;
+    color:#b8860b;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav ul a{
+    text-decoration:none;
+    color:#5a4522;
+    font-weight:600;
+    transition:.3s;
+    position:relative;
+}
+
+nav ul a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    left:0;
+    bottom:-6px;
+    background:#d4af37;
+    transition:.4s;
+}
+
+nav ul a:hover::after{
+    width:100%;
+}
+
+.menu-btn{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    background:
+    linear-gradient(rgba(0,0,0,.35),
+    rgba(0,0,0,.35)),
+    url("file:///C:/Users/infop/Desktop/Coding%20World/New%20folder/WhatsApp%20Image%202026-06-28%20at%2016.01.43%20(1).jpeg")
+    center center/cover;
+}
+
+.hero-content{
+    max-width:900px;
+    color:white;
+    animation:fadeUp 1.3s ease;
+}
+
+.hero h4{
+    font-size:28px;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:72px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero span{
+    display:block;
+    color:#ffd35b;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.9;
+    margin-bottom:40px;
+}
+
+/* Buttons */
+
+.btn,
+.btn2{
+    display:inline-block;
+    padding:16px 40px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:.35s;
+    margin:10px;
+    font-weight:600;
+}
+
+.btn{
+    background:#d4af37;
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(212,175,55,.4);
+}
+
+.btn2{
+    background:white;
+    color:#6d5300;
+}
+
+.btn2:hover{
+    transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+    padding:120px 8%;
+}
+
+.container{
+    max-width:1250px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title h2{
+    font-family:'Cinzel',serif;
+    font-size:48px;
+    color:#8c6700;
+}
+
+.section-title p{
+    margin-top:15px;
+    color:#666;
+    font-size:18px;
+}
+
+/* About */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:25px;
+    border:8px solid white;
+    box-shadow:0 30px 60px rgba(0,0,0,.15);
+}
+
+.about-text h3{
+    font-family:'Cinzel',serif;
+    font-size:40px;
+    margin-bottom:25px;
+    color:#b8860b;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:2;
+    margin-bottom:20px;
+}
+
+/* Story */
+
+.story-box{
+    background:white;
+    border-radius:25px;
+    padding:60px;
+    border:2px solid #ecd38a;
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.story-box p{
+    font-size:18px;
+    line-height:2;
+    text-align:justify;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:20px;
+    transition:.5s;
+    cursor:pointer;
+    border:5px solid white;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 25px 50px rgba(0,0,0,.2);
+}
+
+/* ==========================================
+   AARTHI CARDS
+========================================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:rgba(255,255,255,.92);
+    border-radius:22px;
+    padding:40px;
+    text-align:center;
+    border:2px solid #e8d39b;
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:6px;
+    left:0;
+    top:0;
+    background:linear-gradient(to right,#b8860b,#ffd76d,#b8860b);
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 50px rgba(184,134,11,.25);
+}
+
+.card h3{
+    font-family:'Cinzel',serif;
+    color:#8b6508;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.card h1{
+    color:#d4af37;
+    font-size:46px;
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.contact-box{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:60px;
+    border-radius:25px;
+    text-align:center;
+    border:2px solid #e8d39b;
+    box-shadow:0 25px 60px rgba(0,0,0,.08);
+}
+
+.contact-box h3{
+    font-family:'Cinzel',serif;
+    color:#b8860b;
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.contact-box p{
+    font-size:20px;
+    margin:18px 0;
+    color:#555;
+}
+
+.contact-buttons{
+    margin-top:35px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+    background:#f1ece3;
+    text-align:center;
+    padding:70px 20px;
+    border-top:4px solid #d4af37;
+}
+
+footer h2{
+    font-family:'Cinzel',serif;
+    color:#b8860b;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#666;
+    margin:10px;
+}
+
+/* ==========================================
+   FLOATING LOTUS
+========================================== */
+
+.floating-lotus{
+    position:fixed;
+    width:70px;
+    height:70px;
+    background:rgba(255,215,120,.15);
+    border-radius:50%;
+    filter:blur(1px);
+    z-index:-1;
+    animation:floatLotus 12s infinite ease-in-out;
+}
+
+.lotus1{
+    left:5%;
+    top:25%;
+}
+
+.lotus2{
+    right:8%;
+    top:65%;
+}
+
+.lotus3{
+    left:45%;
+    bottom:5%;
+}
+
+@keyframes floatLotus{
+
+0%{
+transform:translateY(0px) rotate(0deg);
+}
+
+50%{
+transform:translateY(-40px) rotate(180deg);
+}
+
+100%{
+transform:translateY(0px) rotate(360deg);
+}
+
+}
+
+/* ==========================================
+   BELLS
+========================================== */
+
+.floating-bell{
+    position:fixed;
+    width:40px;
+    height:80px;
+    right:20px;
+    background:linear-gradient(#ffd76d,#c89600);
+    border-radius:20px;
+    opacity:.25;
+    animation:swingBell 4s infinite ease-in-out;
+}
+
+.bell1{
+top:130px;
+}
+
+.bell2{
+top:330px;
+left:20px;
+}
+
+@keyframes swingBell{
+
+0%{
+transform:rotate(-10deg);
+}
+
+50%{
+transform:rotate(10deg);
+}
+
+100%{
+transform:rotate(-10deg);
+}
+
+}
+
+/* ==========================================
+   FADE UP
+========================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.reveal{
+
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#f3f3f3;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#c79d1b;
+border-radius:10px;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:992px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.section-title h2{
+
+font-size:38px;
+
+}
+
+nav{
+
+padding:18px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.menu-btn{
+
+display:block;
+
+}
+
+nav ul{
+
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:white;
+display:none;
+flex-direction:column;
+padding:25px;
+
+}
+
+nav ul.active{
+
+display:flex;
+
+}
+
+.hero{
+
+padding:40px 20px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero h4{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.btn,
+.btn2{
+
+display:block;
+margin:15px auto;
+width:250px;
+
+}
+
+.story-box{
+
+padding:35px;
+
+
+}
+
+.contact-box{
+
+padding:35px;
+
+}
+
+.card{
+
+padding:30px;
+
+}
+
+.logo{
+
+font-size:22px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.section-title h2{
+
+font-size:30px;
+
+}
+
+.about-text h3{
+
+font-size:30px;
+
+}
+
+.card h1{
+
+font-size:34px;
+
+}
+
+.card h3{
+
+font-size:22px;
+
+}
+
+.contact-box p{
+
+font-size:17px;
+
+}
+
+}
